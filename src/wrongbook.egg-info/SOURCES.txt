@@ -1,0 +1,12 @@
+pyproject.toml
+src/app_cli.py
+src/app_gui.py
+src/wrongbook/__init__.py
+src/wrongbook/core.py
+src/wrongbook/lecture_map.py
+src/wrongbook/resources.py
+src/wrongbook.egg-info/PKG-INFO
+src/wrongbook.egg-info/SOURCES.txt
+src/wrongbook.egg-info/dependency_links.txt
+src/wrongbook.egg-info/requires.txt
+src/wrongbook.egg-info/top_level.txt
